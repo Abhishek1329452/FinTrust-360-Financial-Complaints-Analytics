@@ -80,7 +80,7 @@ FinTrust-360/
 Fictional training data, not evidence about real financial institutions. Complaint volume is not a complaint rate without customer/exposure denominators. Timely response does not establish satisfaction or resolution quality. October 2026 is partial. No official service targets are implied.
 
 ## Project status
-CSV metrics verified; final PBIX, screenshot, SQL execution results and cleaning log should be checked by the project author before publication. Add the actual GitHub repository URL to the submission once published.
+CSV metrics verified; final PBIX, screenshot, SQL execution results and cleaning log are checked by the project author.
 
 ## AI disclosure
 See [AI_USAGE.md](AI_USAGE.md).
