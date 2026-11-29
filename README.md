@@ -1,4 +1,5 @@
 # FinTrust 360 – Financial Customer Complaints & Response Analytics
+<img width="1345" height="745" alt="Dashboard1" src="https://github.com/user-attachments/assets/f2772693-54ca-4317-8ba1-f791177b3408" />
 
 ## Project overview
 An end-to-end portfolio project using fictional financial-service complaint records to investigate complaint volume, customer issues and response performance. Coverage: 1 October 2025 to 15 October 2026.
